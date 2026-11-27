@@ -1,0 +1,30 @@
+# Data manipulation
+pandas
+numpy
+openpyxl
+
+# Jupyter Notebook
+jupyter
+ipykernel
+
+# Text normalization and similarity
+rapidfuzz
+unidecode
+regex
+
+# Machine Learning
+scikit-learn
+
+# NLP and embeddings (later matching phase)
+sentence-transformers
+
+# Configuration
+PyYAML
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Testing
+pytest
